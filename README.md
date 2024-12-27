@@ -1,6 +1,6 @@
 # Recepty
 
-## Bezmasité recepty
+## Bezmäsité recepty
 
 - [Šošovicové karí s kokosovým mliekom](bezmasite/sosovicove-kari.md)
 
