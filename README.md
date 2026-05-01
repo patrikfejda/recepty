@@ -6,6 +6,7 @@
 
 ## Koláče
 
+- [Mrkvový koláč](kolace/mrkvovy-kolac.md)
 - [Papyne brownies](kolace/papyne-brownies.md)
 - [Tiramisu s amarettom](kolace/tiramisu-s-amarettom.md)
 
