@@ -7,6 +7,7 @@
 ## Koláče
 
 - [Papyne brownies](kolace/papyne-brownies.md)
+- [Tiramisu s amarettom](kolace/tiramisu-s-amarettom.md)
 
 ## Vianočné recepty
 
