@@ -25,9 +25,9 @@
 
 ## Postup
 
-1. Mrkvu nakrájajte na tenké kolieska cca 0,5 mm. V hrnci rozohrejte olej a zľahka orestujte mrkvu spolu s nastrúhaným zázvorom.  
+1. Mrkvu nakrájajte na tenké kolieska cca 1 mm. V hrnci rozohrejte olej a zľahka orestujte mrkvu spolu s nastrúhaným zázvorom.  
 
-2. Do panvice pridajte krájané paradajky, kokosové mlieko, vývar (radšej menej na začiatok nech to neni moc riedke) a dochuťte karí korením, sójovou omáčkou a čiernym korením. Prikryte pokrievkou a varte asi 10 minút, aby bola mrkva polomäkká. Najprv dáme menej korenia, lebo chuť sa po pridaní šošovice riadne zmení. 
+2. Do hrnca pridajte krájané paradajky, kokosové mlieko, vývar (radšej menej na začiatok nech to neni moc riedke) a dochuťte karí korením, sójovou omáčkou a čiernym korením. Prikryte pokrievkou a varte asi 10 minút, aby bola mrkva polomäkká. Najprv dáme menej korenia, lebo chuť sa po pridaní šošovice riadne zmení. 
 
 3. Uvarte šošovicu separátne. Vodu zo šošovice vylejeme. Prisypte varenú červenú šošovicu, zamiešajte a pokračujte vo varení ďalších 10 minút pod pokrievkou, až kým šošovica aj mrkva nezmäknú. Podľa potreby prilievajte zvyšný vývar, aby ste udržali dostatočné množstvo šťavy.  
 
